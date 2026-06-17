@@ -6,7 +6,7 @@ Projekt zawiera serię zapytań analitycznych przygotowanych w środowisku **Mic
 Trening praktycznych umiejętności wyciągania, łączenia oraz podsumowywania danych pod kątem rozwiązywania problemów biznesowych.
 
 ### Wykorzystane techniki SQL:
-* Łączenie tabel (`INNER JOIN`)
+* Łączenie tabel (`JOIN`)
 * Agregacja i grupowanie danych (`GROUP BY`, `COUNT` oraz `AVG`)
 * Ograniczanie liczby zwracanych wyników (`TOP`)
 * Filtrowanie danych na poziomie wierszy (`WHERE`, `HAVING`)
