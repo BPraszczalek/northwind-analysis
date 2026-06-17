@@ -1,4 +1,4 @@
-# Analiza danych sprzedażowych (Baza Northwind)
+# Analiza danych Bazy Northwind
 
 Projekt zawiera serię zapytań analitycznych przygotowanych w środowisku **Microsoft SQL Server** na bazie danych *Northwind*. 
 
