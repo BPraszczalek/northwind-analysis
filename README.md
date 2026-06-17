@@ -3,7 +3,7 @@
 Projekt zawiera serię zapytań analitycznych przygotowanych w środowisku **Microsoft SQL Server** na bazie danych *Northwind*. 
 
 ### Cel projektu:
-Trening praktycznych umiejętności wyciągania i łączenia danych pod kątem rozwiązywania problemów biznesowych (sprzedaż, klienci, stany magazynowe).
+Trening praktycznych umiejętności wyciągania, łączenia oraz podsumowywania danych pod kątem rozwiązywania problemów biznesowych.
 
 ### Wykorzystane techniki SQL:
 * Łączenie tabel (`INNER JOIN`)
