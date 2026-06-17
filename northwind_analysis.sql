@@ -37,7 +37,6 @@ dla najstarszego zamówienia.
 Zastosuj JOIN.
 ========================================================= */
 
-CREATE VIEW G5_69607.vw_L05_Z3 AS
 SELECT TOP 1 o.OrderID, c.CompanyName, o.OrderDate
 FROM Orders o 
 JOIN Customers c ON c.CustomerID = o.CustomerID
